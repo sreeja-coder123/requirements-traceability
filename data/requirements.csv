@@ -1,0 +1,9 @@
+req_id,requirement
+R01,User can register
+R02,User can log in
+R03,User can reset password
+R04,User can search products
+R05,User can add items to cart
+R06,User can remove items from cart
+R07,User can place an order
+R08,User receives an order email
